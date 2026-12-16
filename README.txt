@@ -1,5 +1,5 @@
-Varnica Arora academic website starter
+Multi-page academic website starter for Varnica Arora.
 
-This is a static website. The main page is index.html.
-To publish with Cloudflare Pages, upload the contents of this folder to the root of the GitHub repository.
-Before final publication, add your CV as Varnica_Arora_CV.pdf and update the email link and draft text.
+Upload all five HTML files to the root of the GitHub repository, replacing the existing index.html.
+Pages: index.html (home), sacal.html, research-publications.html, teaching.html, contact.html.
+Update draft text and replace the email placeholder before launch. Add a CV link/file later if desired.
