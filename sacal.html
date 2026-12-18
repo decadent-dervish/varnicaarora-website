@@ -1,45 +1,244 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Varnica Arora, Assistant Professor of Psychology at Stonehill College.">
-<title>SACAL | Varnica Arora</title><style>
-:root{--paper:#f5f1e8;--ink:#302f28;--muted:#706d60;--earth:#77745b;--line:#d9d2c3;--accent:#9a674c;--serif:Georgia,"Times New Roman",serif;--sans:"Avenir Next",Avenir,"Segoe UI",sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 var(--sans);-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration-color:#aaa18e;text-underline-offset:4px}a:hover{color:var(--accent)}
-.wrap{width:min(1000px,calc(100% - 48px));margin:0 auto}
-header{padding:27px 0 21px;border-bottom:1px solid var(--line)}
-.nav{display:flex;justify-content:space-between;align-items:center;gap:24px}
-.brand{font:21px var(--serif);text-decoration:none;white-space:nowrap}
-nav{display:flex;gap:23px;flex-wrap:wrap}nav a{font-size:12px;letter-spacing:.075em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
-nav a.active,nav a:hover{color:var(--accent)}
-main{min-height:70vh;padding:78px 0 95px}
-.eyebrow{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--earth);font-weight:600}
-h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.2}
-h1{font-size:clamp(42px,6vw,65px);letter-spacing:-.025em;margin:12px 0 18px}
-h2{font-size:31px;margin:0 0 22px}h3{font-size:23px;margin:30px 0 8px}
-.lead{font:21px/1.65 var(--serif);color:#555348;max-width:730px}
-.content{max-width:760px;color:#514f44}.content p{margin:0 0 17px}
-.home-intro{max-width:760px}.home-intro .lead{margin-top:24px}
-.home-details{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);max-width:760px;color:var(--muted);font-size:14px}
-.item{padding:20px 0;border-top:1px solid var(--line)}.item:first-child{border-top:0;padding-top:0}
-.item-label{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);font-weight:600}
-.small{font-size:13px;color:var(--muted)}
-ul{padding-left:20px}li{padding:3px 0}
-footer{border-top:1px solid var(--line);padding:25px 0 38px;color:var(--muted);font-size:12px}
-@media(max-width:700px){.wrap{width:calc(100% - 36px)}.nav{align-items:flex-start;flex-direction:column;gap:14px}nav{gap:12px 17px}main{padding:58px 0 70px}.lead{font-size:19px}}
-</style></head>
-<body><header><div class="wrap nav"><a class="brand" href="index.html">Varnica Arora</a><nav aria-label="Main navigation"><a href="sacal.html" class="active">SACAL</a><a href="research-publications.html">Research & Publications</a><a href="teaching.html">Teaching</a><a href="contact.html">Contact</a></nav></div></header>
-<main class="wrap">
-<div class="eyebrow">Research lab</div><h1>SACAL</h1>
-<div class="content">
-  <h2>Suicide and Community Action Lab</h2>
-  <p>SACAL is a research lab at Stonehill College that brings students, researchers, and community partners together to develop collaborative approaches to understanding and preventing suicide. The lab's work centers lived experience, social context, and community knowledge.</p>
-  <h3>Current projects</h3>
-  <div class="item">
-    <div class="item-label">Central India</div>
-    <h3>GOTH BAAT</h3>
-    <p><em>Building Community Infrastructure to Promote Youth Suicide Prevention in Central India.</em></p>
-    <p>GOTH BAAT explores how community dialogue, peer support, and youth advocacy can strengthen responses to distress and suicidal behaviors, with attention to romantic relationships and the social inequalities that shape young people's lives.</p>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The Suicide and Community Action Lab (SACAL) at Stonehill College.">
+<title>SACAL | Varnica Arora</title>
+
+<style>
+:root {
+  --paper: #f5f1e8;
+  --ink: #302f28;
+  --muted: #706d60;
+  --earth: #77745b;
+  --line: #d9d2c3;
+  --accent: #9a674c;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.75 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration-color: #aaa18e;
+  text-underline-offset: 4px;
+}
+
+a:hover {
+  color: var(--accent);
+}
+
+.wrap {
+  width: min(1000px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+header {
+  padding: 27px 0 21px;
+  border-bottom: 1px solid var(--line);
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.brand {
+  font: 21px var(--serif);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+nav {
+  display: flex;
+  gap: 23px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  font-size: 12px;
+  letter-spacing: .075em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--muted);
+}
+
+nav a.active,
+nav a:hover {
+  color: var(--accent);
+}
+
+main {
+  min-height: 70vh;
+  padding: 70px 0 95px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: var(--earth);
+  font-weight: 600;
+}
+
+h1, h2, h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(42px, 6vw, 60px);
+  letter-spacing: -.025em;
+  margin: 12px 0 28px;
+}
+
+h2 {
+  font-size: 32px;
+  margin: 0 0 24px;
+}
+
+h3 {
+  font-size: 25px;
+  margin: 0 0 18px;
+}
+
+.content {
+  max-width: 820px;
+}
+
+.content p {
+  margin: 0 0 20px;
+}
+
+.name-meaning {
+  color: var(--muted);
+}
+
+section {
+  margin-top: 68px;
+  padding-top: 35px;
+  border-top: 1px solid var(--line);
+}
+
+.project {
+  max-width: 820px;
+}
+
+.project p {
+  margin: 0 0 20px;
+}
+
+.project-name {
+  color: var(--accent);
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 25px 0 38px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media(max-width: 700px) {
+  .wrap {
+    width: calc(100% - 36px);
+  }
+
+  .nav {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  nav {
+    gap: 12px 17px;
+  }
+
+  main {
+    padding: 55px 0 70px;
+  }
+
+  section {
+    margin-top: 50px;
+    padding-top: 28px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Varnica Arora</a>
+
+    <nav aria-label="Main navigation">
+      <a class="active" href="sacal.html">SACAL</a>
+      <a href="research-publications.html">Research & Publications</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="contact.html">Contact</a>
+    </nav>
   </div>
-  <p class="small">More information about lab members, student collaborations, and additional projects will be added here.</p>
-</div>
-</main><footer><div class="wrap">© 2026 Varnica Arora · Psychology, Stonehill College</div></footer></body></html>
+</header>
+
+<main class="wrap">
+
+  <div class="eyebrow">Suicide and Community Action Lab · Stonehill College</div>
+
+  <h1>SACAL</h1>
+
+  <div class="content">
+
+    <p><strong>SACAL (Suicide and Community Action Lab)</strong> is a research collective dedicated to understanding the intersections of suicide, culture, and social life through qualitative and participatory methods.</p>
+
+    <p>The name <em>SACAL</em> is intentional. In Chhattisgarhi, <em>sakal</em> means <strong>to gather, collect, and bring together as a whole</strong>. The term carries an ethic of inclusion and care, reflecting the lab’s commitment to community-engaged scholarship that brings together lived experience, local knowledge, and critical psychology to reimagine suicide prevention.</p>
+
+    <p>SACAL’s work foregrounds the voices of people and communities most affected by suicide, particularly in contexts marked by social exclusion, stigma, and moral regulation. Through methods such as ethnography, in-depth interviews, participatory action research, and surveys, the lab examines how suicide is entangled with questions of belonging, shame, and community-based care.</p>
+
+    <p>At its core, SACAL is not only a site of research, but a space of <strong>gathering</strong>: of scholars, students, practitioners, and community members animated by a shared commitment to producing knowledge that is ethically grounded, culturally responsive, and oriented toward improving the lives of young people in distress.</p>
+
+  </div>
+
+  <section>
+    <div class="eyebrow">Research and Community Partnerships</div>
+    <h2>Projects</h2>
+
+    <div class="project">
+
+      <h3 class="project-name">GOTH BAAT</h3>
+
+      <p>GOTH BAAT (“everyday, friendly dialogue” in Chhattisgarhi) is a Participatory Action Research project for youth suicide prevention co-developed by <a href="https://www.shaheedhospital.org/" target="_blank" rel="noopener noreferrer">Shaheed Hospital</a>, the Suicide and Community Action Lab (SACAL) at Stonehill College, and young people with lived experience in Chhattisgarh, Central India.</p>
+
+      <p>The project focuses on psychosocial distress related to romantic relationships, a significant yet underrecognized context for youth suicide in the region. GOTH BAAT recognizes that such distress is often shaped by structural violence, including caste and gender hierarchies and economic precarity.</p>
+
+      <p>The project aims to build peer support networks and strengthen youth-led efforts for social change, contributing to suicide prevention grounded in community and cultural knowledge.</p>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    © 2026 Varnica Arora · Psychology, Stonehill College
+  </div>
+</footer>
+
+</body>
+</html>
